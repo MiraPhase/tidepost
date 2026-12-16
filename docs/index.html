@@ -1,0 +1,107 @@
+<!doctype html>
+<html lang="zh-Hans">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#f7f4eb">
+<meta name="description" content="用海岸版画或自己的照片调一版墨，写下近况，盖上邮戳。把明信片存成图片，或在一张 A4 纸上裁折成真。">
+<title>潮汐印房 · Tidepost Press</title>
+<link rel="icon" href="./mark.svg" type="image/svg+xml">
+<link rel="preload" as="image" href="./art/beacon.webp" fetchpriority="high">
+<link rel="preload" as="font" href="./font/press.woff" type="font/woff" crossorigin>
+<link rel="stylesheet" href="./press.css">
+</head>
+<body>
+<svg aria-hidden="true" class="defs" xmlns="http://www.w3.org/2000/svg">
+<defs>
+<symbol id="sea" viewBox="0 0 24 24"><path d="M2 9q2 2 5 0t5 0 5 0 5 0M2 14q2 2 5 0t5 0 5 0 5 0M2 19q2 2 5 0t5 0 5 0 5 0M8 6a4 4 0 0 1 8 0"/></symbol>
+<symbol id="box" viewBox="0 0 24 24"><path d="M3 11 6 4h12l3 7v8a1 1 0 0 1-1 1H4a1 1 0 0 1-1-1zM3 11h5l1.5 3h5l1.5-3h5M9 7.5h6"/></symbol>
+<symbol id="picture" viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="16" rx="2"/><circle cx="9" cy="9" r="1.8"/><path d="m4 19 5-5 3 3 5-6 4 4"/></symbol>
+<symbol id="zoom" viewBox="0 0 24 24"><circle cx="10.5" cy="10.5" r="7"/><path d="m16 16 5 5M7.5 10.5h6m-3-3v6"/></symbol>
+<symbol id="bookmark" viewBox="0 0 24 24"><path d="M6 21V4q0-1 1-1h10q1 0 1 1v17l-6-4z"/></symbol>
+<symbol id="bookmarkDone" viewBox="0 0 24 24"><path d="M6 21V4q0-1 1-1h10q1 0 1 1v17l-6-4z" fill="currentColor"/></symbol>
+<symbol id="output" viewBox="0 0 24 24"><rect x="3.5" y="3" width="13.5" height="14" rx="2"/><path d="M7 21h12q2 0 2-2V7M4 14l4-4 3 2 2-3 4 4"/><circle cx="8" cy="7" r=".7"/></symbol>
+<symbol id="write" viewBox="0 0 24 24"><path d="M12 20H4V4h10m6.5-.5a2.1 2.1 0 0 1 0 3l-9 9-4 1 1-4 9-9a2.1 2.1 0 0 1 3 0Zm-5 2L18.5 9"/></symbol>
+<symbol id="mail" viewBox="0 0 24 24"><rect x="2" y="5" width="20" height="14" rx="2"/><path d="m3 6 9 7 9-7"/></symbol>
+<symbol id="seal" viewBox="0 0 24 24"><path d="M3 21h18M5 17v-2q0-3 3-3h2l-1-6a3 3 0 1 1 6 0l-1 6h2q3 0 3 3v2H5z"/></symbol>
+<symbol id="flip" viewBox="0 0 24 24"><path d="M12 3v2m0 4v2m0 4v2m0 3v1M8 5 3 8v8l5 3zm8 0 5 3v8l-5 3z"/></symbol>
+<symbol id="dismiss" viewBox="0 0 24 24"><path d="m6 6 12 12M18 6 6 18"/></symbol>
+<symbol id="plus" viewBox="0 0 24 24"><path d="M5 12h14m-7-7v14"/></symbol>
+<symbol id="spark" viewBox="0 0 24 24"><path d="M10 3q1 9 9 10-8 1-9 9-1-8-8-9Q9 12 10 3ZM19 2v6m-3-3h6"/></symbol>
+<symbol id="check" viewBox="0 0 24 24"><path d="m4 12 5 5L20 6"/></symbol>
+<symbol id="remove" viewBox="0 0 24 24"><path d="M3 6h18M9 6V3h6v3M5 6l1 15h12l1-15M10 10v7m4-7v7"/></symbol>
+<symbol id="share" viewBox="0 0 24 24"><path d="m7 11 10-5M7 13l10 5"/><circle cx="5" cy="12" r="2.5"/><circle cx="19" cy="5" r="2.5"/><circle cx="19" cy="19" r="2.5"/></symbol>
+<symbol id="print" viewBox="0 0 24 24"><rect x="6" y="13" width="12" height="8"/><path d="M6 17H3V7h18v10h-3M6 7V3h12v4m-2 3h2"/></symbol>
+<symbol id="pen" viewBox="0 0 24 24"><path d="m17 3 4 4-12 12-6 2 2-6zM14 6l4 4"/></symbol>
+<symbol id="left" viewBox="0 0 24 24"><path d="m8 3-5 5 5 5M3 8h12a6 6 0 1 1 0 12H8"/></symbol>
+<symbol id="right" viewBox="0 0 24 24"><path d="m16 3 5 5-5 5M21 8H9a6 6 0 1 0 0 12h7"/></symbol>
+<symbol id="studies" viewBox="0 0 24 24"><rect x="3.3" y="4.5" width="13.6" height="15.8" rx="1.7"/><path d="M8 4.5V2.7h9.7A3.3 3.3 0 0 1 21 6v10.3h-4.1M4 16.3l4.2-4.8 2.8 2.8 2.2-2.3 3.7 4.4"/><circle cx="7.5" cy="8.3" r=".72"/></symbol>
+<symbol id="read" viewBox="0 0 24 24"><path d="M2 6.2c3.2-.8 6.1-.2 10 2.2 3.9-2.4 6.8-3 10-2.2v12.5c-3.7-.8-6.8-.1-10 2.1-3.2-2.2-6.3-2.9-10-2.1ZM12 8.4v12.4M5.2 10.4l3.5 1.2m-3.5 1.9 3.5 1.2m6.6-3.1 3.5-1.2m-3.5 4.3 3.5-1.2"/></symbol>
+<symbol id="chev" viewBox="0 0 24 24"><path d="m9 5 7 7-7 7"/></symbol>
+<symbol id="dice" viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="4"/><path stroke-width="3.2" d="M8 8h.01M8 16h.01M16 8h.01M16 16h.01M12 12h.01"/></symbol>
+</defs>
+</svg>
+<div class="shell">
+<header>
+<div class="brand"><img src="./mark.svg" width="49" height="49" alt=""><div><b>潮汐印房</b><span>TIDEPOST PRESS</span></div></div>
+<nav aria-label="印房">
+<button id="sound" aria-pressed="false" title="开启或关闭海浪环境音"><svg class="i"><use href="#sea"/></svg><span>听海</span></button>
+<button id="shelfOpen"><svg class="i"><use href="#box"/></svg><span>我的印匣</span><b id="savedCount" hidden></b></button>
+</nav>
+</header>
+<main>
+<section class="atelier" aria-label="明信片预览">
+<div class="easel">
+<div class="underprint" aria-hidden="true"></div>
+<div class="print" id="card">
+<button id="plate" class="front print-face" aria-label="放大看明信片正面"><canvas id="frontCanvas" width="1776" height="1260" role="img" aria-label="木刻明信片正面"></canvas></button>
+<button id="letter" class="back print-face" aria-label="放大看明信片背面" tabindex="-1" aria-hidden="true" inert><canvas id="backCanvas" width="1776" height="1260" role="img" aria-label="明信片背面"></canvas></button>
+</div>
+<div class="loading" id="loading" role="status">正在上墨…</div>
+</div>
+<div class="tools">
+<button id="enlarge"><svg class="i"><use href="#zoom"/></svg>放大看</button>
+<button id="keep"><svg class="i"><use href="#bookmark"/></svg><span>收藏</span></button>
+<button id="out"><svg class="i"><use href="#output"/></svg>导出</button>
+</div>
+</section>
+<section class="editor" aria-label="制作明信片">
+<div id="faceEditor">
+<div class="hero">
+<h1><span id="faceHeadline">寄一片海</span><span>。</span></h1>
+<button class="utility" id="shuffle" aria-label="随机换一款版画与印色" title="随机换一款版画与印色"><svg class="i"><use href="#dice"/></svg>随印</button>
+</div>
+<div class="group">
+<div class="line platebar"><div><h2>选版画</h2><button id="seriesToggle" class="chip" data-folio="false" aria-controls="scenes styles"><svg class="i"><use href="#studies"/></svg><span>五种画风</span></button></div><button id="import" class="inklink" title="本地处理，照片不会上传"><svg class="i"><use href="#picture"/></svg>用我的照片</button></div>
+<div class="scenes" id="scenes" role="group" aria-label="选择版画"></div>
+<div class="scenes styles" id="styles" role="group" aria-label="五种艺术风格" hidden></div>
+<div class="folioInfo line" id="folioInfo" hidden><span id="styleTag"></span><button id="readStyle" class="inklink"><svg class="i"><use href="#read"/></svg><span>读画</span><svg class="i xp"><use href="#chev"/></svg></button></div>
+<input id="photoInput" type="file" hidden accept="image/png,image/jpeg,image/webp,image/avif,image/heic,image/heif">
+</div>
+<div class="group">
+<div class="line"><h2>调印色</h2><button class="inklink" id="reset">恢复原色</button></div>
+<div class="inks" id="inks" role="group" aria-label="选择印色"></div>
+<div class="pressure"><label for="ink">墨量</label><input type="range" min="0" max="100" step="1" id="ink"><output for="ink" id="inkValue">72%</output></div>
+</div>
+<div class="line options"><button id="rename"><svg class="i"><use href="#pen"/></svg>改题名</button><button id="mat" aria-pressed="true">留白装裱<span class="switch"></span></button></div>
+<button class="primary wide" id="turn"><svg class="i"><use href="#mail"/></svg>翻面写信</button>
+</div>
+<div id="backEditor" hidden>
+<div class="hero"><h1>见字如晤<span>。</span></h1><button class="utility" id="turnBack"><svg class="i"><use href="#flip"/></svg>看正面</button></div>
+<div class="names"><label>写给<input id="recipient" placeholder="收信人" autocomplete="off" maxlength="24"></label><div class="signature"><label id="senderLabel" for="sender">落款</label><button id="handOpen" class="inklink"><svg class="i"><use href="#pen"/></svg><span>手写</span></button>
+<input id="sender" placeholder="你的名字" autocomplete="off" maxlength="24"><button id="inkSign" hidden aria-label="编辑亲笔落款"><canvas width="380" height="76"></canvas></button></div></div>
+<div class="letterbox"><div class="line"><label for="note">想说的话</label><button id="suggest" class="inklink"><svg class="i"><use href="#spark"/></svg>借一句</button></div><textarea id="note" rows="3" aria-describedby="noteInfo noteMeter" placeholder="比如，今天有一小会儿，很想和你一起看海。" maxlength="300"></textarea><div class="line feedback"><span id="noteInfo">最多 8 行</span><span id="noteMeter" aria-live="polite">0 / 96</span></div></div>
+<div class="stampGroup"><div class="line"><h2>贴邮票</h2><button id="editMark" title="定制邮戳地点和日期" class="inklink"><svg class="i"><use href="#seal"/></svg><span id="markLabel">邮戳</span></button></div>
+<div class="stamps" id="stamps" role="group" aria-label="邮票图案"></div></div>
+<button class="primary wide" id="sealIt"><svg class="i"><use href="#seal"/></svg>盖戳出图</button>
+</div>
+</section>
+</main>
+<footer><span><svg class="tiny-wave" viewBox="0 0 53 14" aria-hidden="true"><path d="M1 4 Q7 -1 14 4T27 4T40 4T52 4M1 10Q7 5 14 10T27 10T40 10T52 10"/></svg><span>海岸木刻明信片</span></span><a rel="noopener noreferrer" target="_blank" href="https://github.com/MiraPhase/tidepost" style="color:inherit;text-underline-offset:3px">GitHub ↗</a><button id="guide">关于印房</button></footer>
+</div>
+<dialog id="popup" aria-labelledby="dialogTitle"><div class="popuphead"><h2 id="dialogTitle"></h2><button id="close" aria-label="关闭"><svg class="i"><use href="#dismiss"/></svg></button></div><div id="content"></div><div id="foot"></div></dialog>
+<div class="snack" id="notice" aria-live="polite" role="status"></div>
+<noscript>请打开 JavaScript 后使用这间印房。</noscript>
+<script type="module" src="./app.mjs"></script>
+</body>
+</html>
